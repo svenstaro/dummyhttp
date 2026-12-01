@@ -20,7 +20,7 @@ strip = true
 Inflector = { version = "0.11", default-features = false }
 anyhow = "1"
 axum = { version = "0.8", features = ["http2"] }
-axum-server = "0.8"
+axum-server = "0.9"
 chrono = "0.4.44"
 clap = { version = "4", features = ["derive", "cargo", "wrap_help"] }
 clap_complete = "4"
@@ -47,6 +47,6 @@ port_check = "0.3"
 predicates = "3"
 pretty_assertions = "1.2"
 reqwest = { version = "0.13", features = ["blocking"] }
-rstest = "0.28"
+rstest = "0.29"
 rstest_reuse = "0.7.0"
 url = "2.5"
